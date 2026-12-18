@@ -12,6 +12,9 @@ const AppSpec spec = AppSpec(
   seedColor: Color(0xFF4A5A8C),
   introEn: 'Tinnitus is managed, not cured. This app does the four things that actually help: background sound so silence stops amplifying it, attention training so it stops being the loudest thing in the room, sleep repair, and a record for the audiology appointment.',
   introAr: 'طنين الأذن يُدار ولا يُشفى. يفعل هذا التطبيق الأشياء الأربعة التي تنفع فعلاً: صوت خلفي حتى يتوقف الصمت عن تضخيمه، وتدريب الانتباه حتى يتوقف عن كونه أعلى شيء في الغرفة، وإصلاح النوم، وسجل لموعد السمعيات.',
+  hasSignature: true,
+  signatureTitleEn: 'Loudness against distress',
+  signatureTitleAr: 'الشدة مقابل الضيق',
   reportTitleEn: 'Tinnitus record',
   reportTitleAr: 'سجل الطنين',
   sections: [
