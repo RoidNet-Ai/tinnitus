@@ -12,7 +12,7 @@ class SignatureSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final lang = state.lang;
-    final entries = state.entries.take(14).toList().reversed.toList();
+    final entries = state.displayEntries.take(14).toList().reversed.toList();
     final scheme = Theme.of(context).colorScheme;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
