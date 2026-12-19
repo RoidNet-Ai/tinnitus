@@ -12,6 +12,7 @@ import '../log/log_page.dart';
 import '../program/program_page.dart';
 import '../report/report_page.dart';
 import '../settings/settings_page.dart';
+import '../sound/sound_page.dart';
 import '../signature/signature_section.dart';
 
 class HomePage extends StatelessWidget {
@@ -149,6 +150,15 @@ class HomePage extends StatelessWidget {
                     MaterialPageRoute(builder: (_) => GuidePage(state: state)),
                   ),
                 ),
+                if (spec.hasSound)
+                  ListTile(
+                    leading: const Icon(Icons.graphic_eq),
+                    title: Text(lang == 'ar' ? 'أصوات' : 'Sounds'),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute(builder: (_) => SoundPage(state: state)),
+                    ),
+                  ),
                 if (spec.foods.isNotEmpty)
                   ListTile(
                     leading: const Icon(Icons.local_dining_outlined),
