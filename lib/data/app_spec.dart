@@ -14,6 +14,7 @@ const AppSpec spec = AppSpec(
   introAr: 'طنين الأذن يُدار ولا يُشفى. يفعل هذا التطبيق الأشياء الأربعة التي تنفع فعلاً: صوت خلفي حتى يتوقف الصمت عن تضخيمه، وتدريب الانتباه حتى يتوقف عن كونه أعلى شيء في الغرفة، وإصلاح النوم، وسجل لموعد السمعيات.',
   hasSignature: true,
   hasSound: true,
+  hasMedicines: false,
   signatureTitleEn: 'Loudness against distress',
   signatureTitleAr: 'الشدة مقابل الضيق',
   reportTitleEn: 'Tinnitus record',
