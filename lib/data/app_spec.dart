@@ -570,7 +570,7 @@ const AppSpec spec = AppSpec(
   weeks: [
     Week(
       titleEn: 'Week 1: measure before you treat',
-      titleAr: 'الأسبوع 1: قس قبل أن تعالج',
+      titleAr: 'الأسبوع الأول: قس قبل أن تعالج',
       steps: [
         PlanStep('Log loudness and distress once a day', 'سجل الشدة والضيق مرة يومياً'),
         PlanStep('Note the time of day it is worst', 'دوّن وقت اليوم الذي يشتد فيه'),
@@ -579,7 +579,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 2: sound at the right level',
-      titleAr: 'الأسبوع 2: الصوت بالمستوى الصحيح',
+      titleAr: 'الأسبوع الثاني: الصوت بالمستوى الصحيح',
       steps: [
         PlanStep('Pick a steady sound and set it just below the tinnitus', 'اختر صوتاً ثابتاً واضبطه أقل من الطنين قليلاً'),
         PlanStep('Twenty minutes in the evening with it on', 'عشرون دقيقة مساءً مع تشغيله'),
@@ -588,7 +588,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 3: break the checking habit',
-      titleAr: 'الأسبوع 3: اكسر عادة الفحص',
+      titleAr: 'الأسبوع الثالث: اكسر عادة الفحص',
       steps: [
         PlanStep('Notice each time you listen for it, and count them for a day', 'لاحظ كل مرة تستمع إليه وعُدّها ليوم واحد'),
         PlanStep('When you catch yourself, name it and go back to the task', 'حين تنتبه سمّه وارجع إلى ما كنت تفعله'),
@@ -597,7 +597,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 4: attention training',
-      titleAr: 'الأسبوع 4: تدريب الانتباه',
+      titleAr: 'الأسبوع الرابع: تدريب الانتباه',
       steps: [
         PlanStep('Ten minutes a day: two sounds, switch attention between them', 'عشر دقائق يومياً: صوتان وبدّل انتباهك بينهما'),
         PlanStep('Rate the distress before and after each session', 'قيّم الضيق قبل كل جلسة وبعدها'),
@@ -606,7 +606,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 5: sleep',
-      titleAr: 'الأسبوع 5: النوم',
+      titleAr: 'الأسبوع الخامس: النوم',
       steps: [
         PlanStep('Sound on all night at the lowest useful level', 'الصوت طوال الليل بأدنى مستوى مفيد'),
         PlanStep('Same bedtime and wake time for seven days', 'موعد نوم واستيقاظ واحد سبعة أيام'),
@@ -615,7 +615,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 6: the thought that follows the sound',
-      titleAr: 'الأسبوع 6: الفكرة التي تتبع الصوت',
+      titleAr: 'الأسبوع السادس: الفكرة التي تتبع الصوت',
       steps: [
         PlanStep('Write the thought that comes with a bad moment', 'اكتب الفكرة التي تأتي مع اللحظة السيئة'),
         PlanStep('Write the kinder, truer version beside it', 'اكتب النسخة الأصدق والألطف بجانبها'),
@@ -624,7 +624,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 7: back into the quiet rooms',
-      titleAr: 'الأسبوع 7: العودة إلى الغرف الهادئة',
+      titleAr: 'الأسبوع السابع: العودة إلى الغرف الهادئة',
       steps: [
         PlanStep('One quiet place you have been avoiding, for ten minutes', 'مكان هادئ واحد تجنبه، عشر دقائق'),
         PlanStep('Take the sound source with you, even unused', 'خذ مصدر الصوت معك حتى دون استخدام'),
@@ -633,7 +633,7 @@ const AppSpec spec = AppSpec(
     ),
     Week(
       titleEn: 'Week 8: read the month',
-      titleAr: 'الأسبوع 8: اقرأ الشهر',
+      titleAr: 'الأسبوع الثامن: اقرأ الشهر',
       steps: [
         PlanStep('Compare week one with this week on the chart', 'قارن الأسبوع الأول بهذا الأسبوع على الرسم'),
         PlanStep('Keep the two habits that moved the distress number', 'أبقِ العادتين اللتين حركتا رقم الضيق'),
