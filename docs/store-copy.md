@@ -5,7 +5,8 @@ Copy is final for both stores. Nothing here is uploaded: the repo only holds the
 ## English
 
 - App name (28 chars): Tinnitus: Sound & Sleep Plan
-- Subtitle / short description (88 chars): Sound enrichment, attention training, sleep and a record for your audiology appointment.
+- App Store subtitle (27 chars): Sound plan and sleep record
+- Play short description (68 chars): Sound enrichment, attention training, sleep and an audiology record.
 - Keywords: tinnitus, ringing in ears, tinnitus sound therapy, tinnitus sleep, tinnitus management
 
 Full description:
@@ -22,14 +23,15 @@ Sleep gets its own section because the 3 a.m. wake is what drives the distress: 
 
 Log loudness and distress separately, with sleep and the sound you used. Four weeks of that is what an audiologist can act on.
 
-Works offline. No account and no cloud: your entries stay on the phone. The free version shows one non-personalised banner ad, and Pro removes it. English and Arabic with full right-to-left layout.
+Works offline. No account and no cloud: your entries stay on the phone. The app carries one non-personalised banner ad, and the lifetime purchase removes it. English and Arabic with full right-to-left layout.
 
 This is a management plan and a record, not a medical device, and it does not replace an audiologist or doctor.
 
 ## Arabic
 
 - App name (28 chars): طنين الأذن: خطة الصوت والنوم
-- Subtitle / short description (55 chars): إثراء الصوت وتدريب الانتباه والنوم وسجل لموعد السمعيات.
+- App Store subtitle (16 chars): خطة صوت وسجل نوم
+- Play short description (55 chars): إثراء الصوت وتدريب الانتباه والنوم وسجل لموعد السمعيات.
 - Keywords: طنين الأذن, طنين, وشيش الأذن, طنين الأذن والنوم, إدارة الطنين
 
 Full description:
@@ -46,7 +48,7 @@ Full description:
 
 سجّل الشدة والضيق منفصلين مع النوم والصوت المستخدم. أربعة أسابيع من ذلك هي ما يمكن لأخصائي السمع أن يتصرف بناء عليه.
 
-يعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. النسخة المجانية تعرض إعلاناً واحداً غير مخصص، وبرو تزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
+يعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. يحمل التطبيق إعلاناً واحداً غير مخصص، والشراء لمرة واحدة يزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
 
 هذه خطة إدارة وسجل وليست جهازاً طبياً ولا تستبدل أخصائي السمع أو الطبيب.
 
