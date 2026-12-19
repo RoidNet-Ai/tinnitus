@@ -22,7 +22,7 @@ Sleep gets its own section because the 3 a.m. wake is what drives the distress: 
 
 Log loudness and distress separately, with sleep and the sound you used. Four weeks of that is what an audiologist can act on.
 
-Works offline. No account, no cloud, no analytics, no ads. English and Arabic with full right-to-left layout.
+Works offline. No account and no cloud: your entries stay on the phone. The free version shows one non-personalised banner ad, and Pro removes it. English and Arabic with full right-to-left layout.
 
 This is a management plan and a record, not a medical device, and it does not replace an audiologist or doctor.
 
@@ -46,7 +46,7 @@ Full description:
 
 سجّل الشدة والضيق منفصلين مع النوم والصوت المستخدم. أربعة أسابيع من ذلك هي ما يمكن لأخصائي السمع أن يتصرف بناء عليه.
 
-يعمل دون إنترنت. لا حساب ولا سحابة ولا تحليلات ولا إعلانات. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
+يعمل دون إنترنت. لا حساب ولا سحابة: تسجيلاتك تبقى على الهاتف. النسخة المجانية تعرض إعلاناً واحداً غير مخصص، وبرو تزيله. بالعربية والإنجليزية مع دعم كامل للاتجاه من اليمين إلى اليسار.
 
 هذه خطة إدارة وسجل وليست جهازاً طبياً ولا تستبدل أخصائي السمع أو الطبيب.
 
@@ -63,4 +63,4 @@ Full description:
 
 ## Store declarations
 
-Health declaration: management information and a personal record, no diagnosis, no cure claim. Data safety: all data on device. Ads: none. Privacy policy required before upload.
+Health declaration: management information and a personal record, no diagnosis, no cure claim. Data safety: all data on device. Ads: one non-personalised banner, no tracking and no ATT prompt; one lifetime in-app purchase (Pro) removes it and adds the appointment sheet. Privacy policy required before upload.
