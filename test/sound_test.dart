@@ -32,6 +32,37 @@ void main() {
     expect(pink, greaterThan(brown), reason: 'pink should be brighter than brown');
   });
 
+  test('every sound arrives at the same loudness', () {
+    // The person sets the volume just below their tinnitus. If switching sound
+    // changes the level, that setting is lost, so loudness is measured here
+    // rather than trusted: peaky textures must be lifted to the same RMS, not
+    // turned down to fit under the ceiling.
+    double rms(List<double> samples) {
+      var energy = 0.0;
+      for (final s in samples) {
+        energy += s * s;
+      }
+      return (energy / samples.length).abs();
+    }
+
+    final levels = {
+      for (final kind in SoundKind.values)
+        kind.name: rms(synth.level(synth.render(kind, seconds: 3))),
+    };
+    final lowest = levels.values.reduce((a, b) => a < b ? a : b);
+    final highest = levels.values.reduce((a, b) => a > b ? a : b);
+    expect(highest / lowest, lessThan(1.25),
+        reason: 'sounds differ in level by more than 1 dB: $levels');
+    for (final kind in SoundKind.values) {
+      final samples = synth.level(synth.render(kind, seconds: 3));
+      var peak = 0.0;
+      for (final s in samples) {
+        if (s.abs() > peak) peak = s.abs();
+      }
+      expect(peak, lessThan(0.98), reason: '${kind.name} clips');
+    }
+  });
+
   test('the pitch band moves with the slider', () {
     final low = NoiseSynth.brightness(synth.shapedBand(synth.sampleRate * 2, 800));
     final high = NoiseSynth.brightness(synth.shapedBand(synth.sampleRate * 2, 6000));

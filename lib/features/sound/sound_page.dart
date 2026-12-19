@@ -227,6 +227,23 @@ class _SoundPageState extends State<SoundPage> {
                 ),
             ],
           ),
+          const SizedBox(height: 8),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Icon(Icons.volume_down,
+                  size: 18, color: Theme.of(context).colorScheme.primary),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  ar
+                      ? 'اجعله هادئًا بما يكفي لسماع جرس إنذار الغرفة، ودع المؤقت يوقفه. الساعات الطويلة بصوت عالٍ قد تُضر بالسمع.'
+                      : 'Keep it quiet enough to hear a smoke alarm, and let the timer stop it. Hours at a loud level can damage hearing.',
+                  style: Theme.of(context).textTheme.bodySmall,
+                ),
+              ),
+            ],
+          ),
         ],
       ),
     );

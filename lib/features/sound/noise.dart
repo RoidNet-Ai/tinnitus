@@ -158,23 +158,33 @@ class NoiseSynth {
     return out;
   }
 
-  /// Sixteen-bit mono WAV, normalised to a comfortable peak so the file can be
-  /// looped without a click at the join.
-  Uint8List wav(List<double> samples) {
-    // Loudness first, then peak: switching from white to brown must not jump
-    // in volume, or the level the person set against their tinnitus is lost.
-    var peak = 0.0;
+  /// The loudness every sound is rendered to. Low enough that the peak of the
+  /// spikiest texture still clears the 0.72 ceiling, so no sound needs turning
+  /// down and all of them arrive at the same volume.
+  static const _targetRms = 0.15;
+
+  /// Brings a rendered sound to the common loudness, so that switching sound
+  /// does not move the level the person set against their tinnitus. One target
+  /// for every sound, chosen so that even the peaky textures (rain's droplets,
+  /// the wave swells) clear the ceiling without being turned down: a sound
+  /// turned down to fit is the same defect as a sound that was never lifted.
+  List<double> level(List<double> samples) {
     var energy = 0.0;
     for (final s in samples) {
-      peak = math.max(peak, s.abs());
       energy += s * s;
     }
     final rms = samples.isEmpty ? 0.0 : math.sqrt(energy / samples.length);
-    var gain = rms == 0 ? 1.0 : 0.18 / rms;
-    if (peak * gain > 0.72) gain = 0.72 / peak;
-    final data = ByteData(samples.length * 2);
-    for (var i = 0; i < samples.length; i++) {
-      final v = (samples[i] * gain * 32767).round().clamp(-32768, 32767);
+    final gain = rms == 0 ? 1.0 : _targetRms / rms;
+    return [for (final s in samples) s * gain];
+  }
+
+  /// Sixteen-bit mono WAV at the common loudness, looped without a click at
+  /// the join.
+  Uint8List wav(List<double> samples) {
+    final leveled = level(samples);
+    final data = ByteData(leveled.length * 2);
+    for (var i = 0; i < leveled.length; i++) {
+      final v = (leveled[i] * 32767).round().clamp(-32768, 32767);
       data.setInt16(i * 2, v, Endian.little);
     }
     final header = ByteData(44);
