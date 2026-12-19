@@ -4,7 +4,7 @@ Tinnitus management plan: sound enrichment, attention retraining, sleep, trigger
 
 - Package: `com.roidnet.tinnitus`
 - Name: Tinnitus: Sound & Sleep Plan / طنين الأذن: خطة الصوت والنوم
-- Content: 46 guide entries in English and Arabic, 7 sections, 0 programme weeks, 5 log fields.
+- Content: 64 guide entries in English and Arabic, 11 sections, 8 programme weeks, 7 log fields.
 - Languages: English and Arabic, full RTL, Latin digits.
 - Storage: on device only (shared_preferences). No account, no network calls, no analytics, no ads.
 
