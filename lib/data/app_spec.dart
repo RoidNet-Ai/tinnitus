@@ -15,6 +15,7 @@ const AppSpec spec = AppSpec(
   hasSignature: true,
   hasSound: true,
   hasMedicines: false,
+  feminine: false,
   proHeadlineEn: 'No ads, and one page for the hearing appointment.',
   proHeadlineAr: 'بلا إعلانات، وصفحة واحدة لموعد السمع.',
   sheetIntroEn: 'The sounds you used, how long you listened, and how sleep went.',
