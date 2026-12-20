@@ -5,6 +5,7 @@ import 'core/state/app_state.dart';
 import 'data/app_spec.dart';
 import 'core/theme/app_theme.dart';
 import 'features/home/home_page.dart';
+import 'features/sound/sound_page.dart';
 
 class AppRoot extends StatelessWidget {
   const AppRoot({super.key, required this.state});
@@ -78,5 +79,10 @@ class _FirstRunGateState extends State<_FirstRunGate> {
   }
 
   @override
-  Widget build(BuildContext context) => HomePage(state: widget.state);
+  Widget build(BuildContext context) => HomePage(
+        state: widget.state,
+        openSound: (context) => Navigator.of(context).push(
+          MaterialPageRoute(builder: (_) => SoundPage(state: widget.state)),
+        ),
+      );
 }

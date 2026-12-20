@@ -11,19 +11,31 @@ import '../about/about_page.dart';
 import '../foods/foods_page.dart';
 import '../guide/guide_page.dart';
 import '../log/log_page.dart';
-import '../medicines/medicine_store.dart';
-import '../medicines/medicines_page.dart';
 import '../program/program_page.dart';
 import '../report/report_page.dart';
 import '../settings/settings_page.dart';
 import '../signature/signature_section.dart';
-import '../sound/sound_page.dart';
 import '../trends/trends_page.dart';
 
 class HomePage extends StatelessWidget {
-  const HomePage({super.key, required this.state});
+  const HomePage({
+    super.key,
+    required this.state,
+    this.openMedicines,
+    this.openSound,
+  });
 
   final AppState state;
+
+  /// The screens this app has, opened by the app rather than imported here.
+  ///
+  /// A tile is layout; the page behind it is the app's. The kit's home page cannot
+  /// import a screen the app does not have - Dart imports are not conditional, and
+  /// the sound screen alone drags an audio dependency into every app that takes the
+  /// home page, whether or not it plays anything. So the app opens its own screens,
+  /// and a tile renders only when both its flag and its opener are there.
+  final Future<void> Function(BuildContext)? openMedicines;
+  final void Function(BuildContext)? openSound;
 
   @override
   Widget build(BuildContext context) {
@@ -185,35 +197,21 @@ class HomePage extends StatelessWidget {
                     MaterialPageRoute(builder: (_) => GuidePage(state: state)),
                   ),
                 ),
-                if (spec.hasMedicines)
+                if (spec.hasMedicines && openMedicines != null)
                   ListTile(
                     leading: const Icon(Icons.medication_outlined),
                     title: Text(lang == 'ar'
                         ? 'أدويتي وقواعدها'
                         : 'My medicines and their rules'),
                     trailing: const Icon(Icons.chevron_right),
-                    onTap: () async {
-                      final store = MedicineStore();
-                      await store.load();
-                      if (!context.mounted) return;
-                      await Navigator.of(context).push(
-                        MaterialPageRoute(
-                          builder: (_) => MedicinesPage(
-                            store: store,
-                            arabic: lang == 'ar',
-                          ),
-                        ),
-                      );
-                    },
+                    onTap: () => openMedicines!(context),
                   ),
-                if (spec.hasSound)
+                if (spec.hasSound && openSound != null)
                   ListTile(
                     leading: const Icon(Icons.graphic_eq),
                     title: Text(lang == 'ar' ? 'أصوات' : 'Sounds'),
                     trailing: const Icon(Icons.chevron_right),
-                    onTap: () => Navigator.of(context).push(
-                      MaterialPageRoute(builder: (_) => SoundPage(state: state)),
-                    ),
+                    onTap: () => openSound!(context),
                   ),
                 if (spec.foods.isNotEmpty)
                   ListTile(
