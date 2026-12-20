@@ -27,8 +27,8 @@ const AppSpec spec = AppSpec(
     'جلسات الصوت وملاحظات النوم في ورقة واحدة',
     'السجل كاملاً، لا الأسابيع الأخيرة فقط',
   ],
-  signatureTitleEn: 'Loudness against distress',
-  signatureTitleAr: 'الشدة مقابل الضيق',
+  signatureTitleEn: 'How loud, and how much it gets to you',
+  signatureTitleAr: 'كم يكون عالياً وكم يُتعبك',
   reportTitleEn: 'Tinnitus record',
   reportTitleAr: 'سجل الطنين',
   sections: [

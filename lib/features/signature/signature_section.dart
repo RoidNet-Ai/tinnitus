@@ -25,7 +25,7 @@ class SignatureSection extends StatelessWidget {
         Text(
           lang == 'ar'
               ? 'خطان منفصلان: الصوت قد يكون عالياً والضيق منخفضاً، وهذا هو الهدف.'
-              : 'Two separate lines: a loud quiet day is the goal, not a contradiction.',
+              : 'Two separate lines, because a loud day is not always a hard day.',
           style: Theme.of(context).textTheme.bodySmall,
         ),
         const SizedBox(height: 12),
