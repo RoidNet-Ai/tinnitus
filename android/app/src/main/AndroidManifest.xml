@@ -3,7 +3,7 @@
          and reads the store. Nothing the person logs leaves the device. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="Tinnitus Relief & Sound Plan"
+        android:label="Tinnitus Relief &amp; Sound Plan"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
