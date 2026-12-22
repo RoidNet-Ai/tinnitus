@@ -153,8 +153,8 @@ const AppSpec spec = AppSpec(
       id: 'attention',
       titleEn: 'Attention, which is the real lever',
       titleAr: 'الانتباه وهو الرافعة الحقيقية',
-      subtitleEn: 'Tinnitus becomes a problem less from the sound than from what the mind does with it. That part is trainable.',
-      subtitleAr: 'يصبح الطنين مشكلة أقل من الصوت وأكثر مما يفعله العقل به. هذا الجزء قابل للتدريب.',
+      subtitleEn: 'Tinnitus becomes distressing when attention locks onto it. Every effective psychological treatment works on that lock, not on the sound.',
+      subtitleAr: 'يصبح الطنين مؤلماً حين يتعلق به الانتباه. كل علاج نفسي فعّال يعمل على هذا التعلق لا على الصوت.',
       items: [
         Item(
           titleEn: 'Notice, name, return',
