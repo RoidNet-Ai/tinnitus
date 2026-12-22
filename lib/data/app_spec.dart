@@ -37,8 +37,8 @@ const AppSpec spec = AppSpec(
       id: 'what',
       titleEn: 'What tinnitus is, and is not',
       titleAr: 'ما هو الطنين وما ليس هو',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'It is a perception, not a sound in the room, and it is not a disease. That distinction is where management starts.',
+      subtitleAr: 'هو إدراك لا صوت في الغرفة وليس مرضاً. هذا التمييز هو بداية الإدارة.',
       items: [
         Item(
           titleEn: 'It is real and it is common',
@@ -95,8 +95,8 @@ const AppSpec spec = AppSpec(
       id: 'sound',
       titleEn: 'Sound enrichment',
       titleAr: 'إثراء الصوت',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Silence is the enemy. In a quiet room the auditory system turns up its own gain, and you hear the tinnitus more.',
+      subtitleAr: 'الصمت هو العدو. في غرفة هادئة يرفع الجهاز السمعي تضخيمه الخاص فتسمع الطنين أكثر.',
       items: [
         Item(
           titleEn: 'Keep a background sound on, not loud',
@@ -153,8 +153,8 @@ const AppSpec spec = AppSpec(
       id: 'attention',
       titleEn: 'Attention, which is the real lever',
       titleAr: 'الانتباه وهو الرافعة الحقيقية',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Tinnitus becomes a problem less from the sound than from what the mind does with it. That part is trainable.',
+      subtitleAr: 'يصبح الطنين مشكلة أقل من الصوت وأكثر مما يفعله العقل به. هذا الجزء قابل للتدريب.',
       items: [
         Item(
           titleEn: 'Notice, name, return',
@@ -211,8 +211,8 @@ const AppSpec spec = AppSpec(
       id: 'sleep',
       titleEn: 'Sleep, where tinnitus does most damage',
       titleAr: 'النوم حيث يضر الطنين أكثر',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'The 3 a.m. wake is the symptom that drives the distress, and it has its own treatment.',
+      subtitleAr: 'الاستيقاظ الثالثة فجراً هو العرض الذي يقود الضيق وله علاجه الخاص.',
       items: [
         Item(
           titleEn: 'Do not go to bed in silence',
@@ -262,8 +262,8 @@ const AppSpec spec = AppSpec(
       id: 'triggers',
       titleEn: 'Triggers worth recording',
       titleAr: 'مسببات تستحق التسجيل',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Not everything is controllable, but the pattern is what makes the log useful.',
+      subtitleAr: 'ليس كل شيء قابلاً للتحكم لكن النمط هو ما يجعل السجل مفيداً.',
       items: [
         Item(
           titleEn: 'Stress is the strongest daily factor',
@@ -313,8 +313,8 @@ const AppSpec spec = AppSpec(
       id: 'care',
       titleEn: 'Appointments and hearing care',
       titleAr: 'المواعيد ورعاية السمع',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'What to ask for, and what the answers mean.',
+      subtitleAr: 'ماذا تطلب وماذا تعني الأجوبة.',
       items: [
         Item(
           titleEn: 'Ask for a full hearing test, not a screening',
@@ -371,8 +371,8 @@ const AppSpec spec = AppSpec(
       id: 'life',
       titleEn: 'Living and working with it',
       titleAr: 'العيش والعمل معه',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'The practical adjustments that keep a loud week from becoming a lost month.',
+      subtitleAr: 'التعديلات العملية التي تمنع أسبوعاً عالياً من أن يصبح شهراً ضائعاً.',
       items: [
         Item(
           titleEn: 'Concentration: break tasks into shorter blocks',
@@ -422,8 +422,8 @@ const AppSpec spec = AppSpec(
       id: 'sound_practice',
       titleEn: 'Sound in practice, without a sound library',
       titleAr: 'الصوت عملياً بلا مكتبة أصوات',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'A hearing-aid company can ship a hundred soundscapes. This app does the part that decides whether sound works: the right level, the right minutes, and the record that shows whether it helped.',
+      subtitleAr: 'شركة معينات سمعية تستطيع تقديم مئة صوت. هذا التطبيق يفعل الجزء الذي يحدد نجاح الصوت: المستوى الصحيح والدقائق الصحيحة والسجل الذي يُظهر إن كان نافعاً.',
       items: [
         Item(
           titleEn: 'Just below the tinnitus, never above it',
@@ -466,8 +466,8 @@ const AppSpec spec = AppSpec(
       id: 'sleep_plan',
       titleEn: 'The night plan',
       titleAr: 'خطة الليل',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Sleep is where tinnitus does most of its damage, and it is the part most likely to improve in the first month.',
+      subtitleAr: 'النوم هو حيث يسبب الطنين معظم ضرره، وهو الجزء الأكثر احتمالاً للتحسن في الشهر الأول.',
       items: [
         Item(
           titleEn: 'Go to bed tired, not worried',
@@ -503,8 +503,8 @@ const AppSpec spec = AppSpec(
       id: 'attention',
       titleEn: 'Attention, worry and the loop',
       titleAr: 'الانتباه والقلق والحلقة',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Tinnitus becomes a problem less from the sound than from what the mind does with it. That part is trainable.',
+      subtitleAr: 'يصبح الطنين مشكلة أقل من الصوت وأكثر مما يفعله العقل به. هذا الجزء قابل للتدريب.',
       items: [
         Item(
           titleEn: 'Checking makes it louder',
@@ -540,8 +540,8 @@ const AppSpec spec = AppSpec(
       id: 'audiology',
       titleEn: 'The appointment, and the red flags',
       titleAr: 'الموعد والعلامات الخطرة',
-      subtitleEn: '',
-      subtitleAr: '',
+      subtitleEn: 'Tinnitus is usually assessed once properly, and then managed. These are the things worth saying and the things that cannot wait.',
+      subtitleAr: 'الطنين يُقيّم عادة مرة بشكل صحيح ثم يُدار. هذه أمور تستحق الذكر وأخرى لا تنتظر.',
       items: [
         Item(
           titleEn: 'Take the log, not a description',
